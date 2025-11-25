@@ -6,9 +6,7 @@ I’m currently working on [Invoices - Modern Invoicing Solution](https://tecdia
 
 **📫  &nbsp; Reach me:**
 
-[![Facebook](https://img.shields.io/badge/facebook-black?color=1877F2&logoColor=ffffff&style=for-the-badge&logo=facebook)](https://facebook.com/tecdiary)
-[![Twitter](https://img.shields.io/badge/twitter-black?color=1DA1F2&logoColor=ffffff&style=for-the-badge&logo=twitter)](https://twitter.com/tecdiary)
-[![Linkedin](https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/company/tecdiary/)
+[![Facebook](https://img.shields.io/badge/facebook-black?color=1877F2&logoColor=ffffff&style=for-the-badge&logo=facebook)](https://facebook.com/tecdiary) [![Twitter](https://img.shields.io/badge/twitter-black?color=1DA1F2&logoColor=ffffff&style=for-the-badge&logo=twitter)](https://twitter.com/tecdiary) [![Linkedin](https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/company/tecdiary/)
 
 <!--
 **MianSaleem/MianSaleem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
