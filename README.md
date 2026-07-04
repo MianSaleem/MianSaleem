@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-My name is Muhammad Saleem. I work at [Tecdiary IT Solutions](https://tecdiary.net) as Senior PHP Developer. We are specialized in creating clean & modern web applications.
+My name is Muhammad Saleem. I work at [Tecdiary IT Solutions](https://tecdiary.com) as Senior PHP Developer. We are specialized in creating clean & modern web applications.
 
 I’m currently working on [Invoices - Modern Invoicing Solution](https://tecdiary.com/products/invoices-modern-invoice-manager) and looking to collaborate on developing & marketing of the software. 
 
