@@ -2,7 +2,7 @@
 
 My name is Muhammad Saleem. I work at [Tecdiary IT Solutions](https://tecdiary.com) as Senior PHP Developer. We are specialized in creating clean & modern web applications.
 
-I’m currently working on [SMA: Stock Manager Advance with All Modules](https://tecdiary.com/products/stock-manager-advance-with-all-modules), [ViteVPS - VPS & Server Management](https://tecdiary.com/products/vitevps-server-vps-management-app) [Invoices - Modern Invoicing Solution](https://tecdiary.com/products/invoices-modern-invoice-manager) and looking to collaborate on developing & marketing of the software. 
+I’m currently working on [SMA: Stock Manager Advance with All Modules](https://tecdiary.com/products/stock-manager-advance-with-all-modules), [ViteVPS - VPS & Server Management](https://tecdiary.com/products/vitevps-server-vps-management-app) and [Invoices - Modern Invoicing Solution](https://tecdiary.com/products/invoices-modern-invoice-manager) and looking to collaborate on developing & marketing of the software. 
 
 **📫  &nbsp; Reach me:**
 
